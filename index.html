@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Study App</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <h1>⚡ NeuroPrep</h1>
+
+    <button onclick="showSection('dashboard')">Dashboard</button>
+    <button onclick="showSection('quiz')">AI Quiz</button>
+    <button onclick="showSection('planner')">Planner</button>
+    <button onclick="showSection('focus')">Focus</button>
+    <button onclick="showSection('analytics')">Analytics</button>
+  </aside>
+
+  <main class="content">
+
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+
+      <div class="stats">
+        <div class="card">
+          <h3>Level</h3>
+          <p id="level">1</p>
+        </div>
+
+        <div class="card">
+          <h3>XP</h3>
+          <p id="xp">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Streak</h3>
+          <p id="streak">0</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="hidden">
+
+      <h2>AI Quiz Generator</h2>
+
+      <select id="subject">
+        <option>Physics</option>
+        <option>Chemistry</option>
+        <option>Math</option>
+      </select>
+
+      <input id="chapter" placeholder="Enter chapter">
+
+      <select id="difficulty">
+        <option>Easy</option>
+        <option>Medium</option>
+        <option>Hard</option>
+      </select>
+
+      <button id="generateQuizBtn">
+        Generate Quiz
+      </button>
+
+      <div id="quizContainer"></div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
